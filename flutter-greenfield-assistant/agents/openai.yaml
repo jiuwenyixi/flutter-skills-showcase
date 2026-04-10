@@ -1,0 +1,7 @@
+interface:
+  display_name: "Flutter 开发期助手"
+  short_description: "新 Flutter 项目开发阶段的高质量协作 skill"
+  default_prompt: "Use $flutter-greenfield-assistant when starting or evolving a new Flutter project, especially for structure, state management, routing, DI, networking, and deciding whether an abstraction is justified."
+
+policy:
+  allow_implicit_invocation: true

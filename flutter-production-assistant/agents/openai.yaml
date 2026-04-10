@@ -1,0 +1,7 @@
+interface:
+  display_name: "Flutter 维护助手"
+  short_description: "成熟 Flutter 项目的分析、修改与评审 skill"
+  default_prompt: "Use $flutter-production-assistant for analysis, review, or implementation work in a mature Flutter app where compatibility and async correctness matter."
+
+policy:
+  allow_implicit_invocation: true
